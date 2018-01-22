@@ -40,5 +40,5 @@ Solving the [BACKEND ZNSS Test](https://gist.github.com/akitaonrails/711b5553533
 
 ps.: item1 is the item offered by the survivor1 and item2 is the item offered by the survivor2.  
 
-**/api/reports**
-    .get - Generate Reports
+**/api/reports**  
+    .get - Generate Reports  
